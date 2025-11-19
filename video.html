@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Відеоплеєр</title>
+    <style>
+        body {
+            font-family: 'Times New Roman', Times, serif;
+            max-width: 900px;
+            margin: 30px auto;
+            padding: 20px;
+            background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);
+            min-height: 100vh;
+        }
+        .container {
+            background: white;
+            padding: 40px;
+            border-radius: 15px;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.3);
+        }
+        h1 {
+            color: #1e3c72;
+            text-align: center;
+            margin-bottom: 30px;
+        }
+        .video-wrapper {
+            margin: 30px 0;
+            background: #000;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.3);
+        }
+        video {
+            width: 100%;
+            display: block;
+        }
+        .video-info {
+            margin-top: 15px;
+            padding: 15px;
+            background: #f8f9fa;
+            border-radius: 8px;
+        }
+        .video-info h3 {
+            margin-top: 0;
+            color: #1e3c72;
+        }
+        .back-link {
+            display: inline-block;
+            margin-top: 30px;
+            padding: 12px 25px;
+            background: #1e3c72;
+            color: white;
+            text-decoration: none;
+            border-radius: 8px;
+            transition: all 0.3s ease;
+        }
+        .back-link:hover {
+            background: #2a5298;
+            transform: translateY(-2px);
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Відеоплеєр</h1>
+        
+        <div class="video-wrapper">
+            <video controls poster="https://via.placeholder.com/800x450/1e3c72/ffffff?text=Video+Player">
+                <source src="https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4" type="video/mp4">
+                <source src="https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.webm" type="video/webm">
+                Ваш браузер не підтримує відео.
+            </video>
+        </div>
+        
+        <div class="video-info">
+            <h3>Big Buck Bunny</h3>
+            <p>Демонстраційне відео для тестування HTML5 відеоплеєра.</p>
+            <p><strong>Можливості плеєра:</strong></p>
+            <ul>
+                <li>Відтворення та пауза</li>
+                <li>Регулювання гучності</li>
+                <li>Повноекранний режим</li>
+                <li>Перемотування</li>
+            </ul>
+        </div>
+        
+        <div class="video-wrapper">
+            <video controls width="100%">
+                <source src="https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ElephantsDream.mp4" type="video/mp4">
+                Ваш браузер не підтримує відео.
+            </video>
+        </div>
+        
+        <div class="video-info">
+            <h3>Elephant's Dream</h3>
+            <p>Ще одне тестове відео в форматі MP4.</p>
+        </div>
+        
+        <a href="index.html" class="back-link">← Повернутися на головну</a>
+    </div>
+</body>
+</html>

@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Аудіоплеєр</title>
+    <style>
+        body {
+            font-family: 'Times New Roman', Times, serif;
+            max-width: 800px;
+            margin: 30px auto;
+            padding: 20px;
+            background: linear-gradient(135deg, #11998e 0%, #38ef7d 100%);
+            min-height: 100vh;
+        }
+        .container {
+            background: white;
+            padding: 40px;
+            border-radius: 15px;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.3);
+        }
+        h1 {
+            color: #11998e;
+            text-align: center;
+            margin-bottom: 30px;
+        }
+        .track {
+            margin: 25px 0;
+            padding: 20px;
+            background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+            border-radius: 12px;
+            box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+            transition: transform 0.3s ease;
+        }
+        .track:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+        }
+        .track h3 {
+            margin-top: 0;
+            color: #11998e;
+            font-size: 20px;
+        }
+        .track p {
+            margin: 10px 0;
+            color: #555;
+        }
+        audio {
+            width: 100%;
+            margin-top: 15px;
+            outline: none;
+        }
+        .back-link {
+            display: inline-block;
+            margin-top: 30px;
+            padding: 12px 25px;
+            background: #11998e;
+            color: white;
+            text-decoration: none;
+            border-radius: 8px;
+            transition: all 0.3s ease;
+        }
+        .back-link:hover {
+            background: #0f8779;
+            transform: translateY(-2px);
+        }
+        .info-box {
+            background: #e8f5e9;
+            padding: 20px;
+            border-radius: 10px;
+            margin-bottom: 30px;
+            border-left: 4px solid #11998e;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🎵 Аудіоплеєр</h1>
+        
+        <div class="info-box">
+            <strong>Можливості аудіоплеєра:</strong>
+            <ul>
+                <li>Відтворення декількох треків</li>
+                <li>Регулювання гучності</li>
+                <li>Перемотування</li>
+                <li>Завантаження аудіо</li>
+            </ul>
+        </div>
+        
+        <div class="track">
+            <h3>Трек 1: Ambient Sound</h3>
+            <p>Спокійна фонова музика для релаксації</p>
+            <audio controls>
+                <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3" type="audio/mpeg">
+            </audio>
+        </div>
+        
+        <div class="track">
+            <h3>Трек 2: Electronic Beat</h3>
+            <p>Енергійна електронна композиція</p>
+            <audio controls>
+                <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-2.mp3" type="audio/mpeg">
+            </audio>
+        </div>
+        
+        <div class="track">
+            <h3>Трек 3: Classical Melody</h3>
+            <p>Класична мелодія для концентрації</p>
+            <audio controls>
+                <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-3.mp3" type="audio/mpeg">
+            </audio>
+        </div>
+        
+        <div class="track">
+            <h3>Трек 4: Jazz Improvisation</h3>
+            <p>Джазова імпровізація для натхнення</p>
+            <audio controls>
+                <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-4.mp3" type="audio/mpeg">
+            </audio>
+        </div>
+        
+        <a href="index.html" class="back-link">← Повернутися на головну</a>
+    </div>
+</body>
+</html>
